@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NHS Class of 2006 Scholarship Fundraiser</title>
+
+<style>
+:root {
+  --gold:#f5c26b;
+  --dark:#070c18;
+  --navy:#0f1a35;
+}
+
+body{
+  margin:0;
+  font-family:'Poppins','Segoe UI',Arial,sans-serif;
+  background:radial-gradient(circle at top,#1a2550,#050911 75%);
+  color:#fff;
+  line-height:1.7;
+}
+
+.hero{
+  background:
+    linear-gradient(rgba(5,9,17,.7),rgba(5,9,17,.9)),
+    url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d") center/cover no-repeat;
+  padding:120px 20px;
+  text-align:center;
+}
+
+.hero h1{color:var(--gold);font-size:3.2rem;margin:10px 0;}
+.hero h2{font-weight:500;margin:5px 0;}
+.hero p{font-size:1.1rem;opacity:.95;}
+
+section{
+  max-width:1100px;
+  margin:auto;
+  padding:70px 22px;
+}
+
+.soft{
+  background:linear-gradient(180deg,#0f1a35,#0b1320);
+  border-radius:20px;
+  margin-top:40px;
+}
+
+h3{color:var(--gold);font-size:2rem;margin-bottom:10px;}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:linear-gradient(180deg,#162455,#101a33);
+  padding:30px;
+  border-radius:16px;
+  text-align:center;
+  box-shadow:0 12px 30px rgba(0,0,0,.45);
+}
+
+.card h4{color:var(--gold);font-size:2.2rem;margin:0;}
+
+button{
+  background:var(--gold);
+  color:#050911;
+  border:none;
+  padding:15px 26px;
+  font-size:1rem;
+  border-radius:10px;
+  cursor:pointer;
+  margin-top:15px;
+}
+
+button:hover{background:#e3b25c;}
+
+.highlight{
+  background:rgba(245,194,107,.15);
+  border-left:4px solid var(--gold);
+  padding:15px;
+  margin-top:25px;
+  border-radius:8px;
+  font-weight:600;
+}
+
+.sponsors .card{min-height:220px;}
+
+.countdown{
+  font-size:1.6rem;
+  margin-top:15px;
+  color:var(--gold);
+}
+
+footer{
+  text-align:center;
+  padding:50px 20px;
+  font-size:.95rem;
+  opacity:.85;
+}
+</style>
+
+<script>
+function countdown(){
+  const target = new Date("March 15, 2026 23:59:59").getTime();
+  const now = new Date().getTime();
+  const diff = target - now;
+  if(diff < 0) return;
+  const d = Math.floor(diff/(1000*60*60*24));
+  const h = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+  document.getElementById("timer").innerHTML =
+    d + " days " + h + " hours remaining";
+}
+setInterval(countdown,1000);
+</script>
+
+</head>
+<body>
+
+<div class="hero">
+  <h2>Newton High School</h2>
+  <h1>Class of 2006</h1>
+  <h2>20th Year Reunion Scholarship Gala</h2>
+  <p>August 1st, 2026 • Ventanas • Atlanta, Georgia</p>
+</div>
+
+<section>
+  <h3>Why We Give Back</h3>
+  <p>
+    The <strong>Newton High School Class of 2006 Scholarship Fund</strong> supports
+    graduating seniors by reducing financial barriers to college and career success.
+    This is our legacy project.
+  </p>
+</section>
+
+<section class="soft">
+  <h3>Gala Tickets</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>$230</h4>
+      <p>Single Ticket</p>
+      <button>Pay via Zelle / Apple Pay</button>
+    </div>
+    <div class="card">
+      <h4>$305</h4>
+      <p>Couples Ticket</p>
+      <button>Pay via Zelle / Apple Pay</button>
+    </div>
+  </div>
+  <div class="highlight">
+    Early Bird Payment Deadline: March 15th, 2026
+    <div class="countdown" id="timer"></div>
+  </div>
+</section>
+
+<section>
+  <h3>Donate to the Scholarship Fund</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>$50</h4><p>Books & Supplies</p>
+    </div>
+    <div class="card">
+      <h4>$100</h4><p>Tuition Assistance</p>
+    </div>
+    <div class="card">
+      <h4>$250+</h4><p>Legacy Impact</p>
+    </div>
+  </div>
+  <div class="highlight">
+    Zelle: newtoncountyclass06@gmail.com<br>
+    Apple Pay: 770-508-4736
+  </div>
+</section>
+
+<section class="soft sponsors">
+  <h3>Sponsorship Opportunities</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>Gold Sponsor</h4>
+      <p>$2,500+</p>
+      <p>Scholarship Naming • Table • Recognition</p>
+    </div>
+    <div class="card">
+      <h4>Silver Sponsor</h4>
+      <p>$1,000</p>
+      <p>Table • Website Recognition</p>
+    </div>
+    <div class="card">
+      <h4>Bronze Sponsor</h4>
+      <p>$500</p>
+      <p>Program Recognition</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h3>Reunion Weekend Events</h3>
+  <ul>
+    <li>7/31 – Throwback Night @ I Luv Bowl (Duluth)</li>
+    <li>8/1 – Scholarship Gala @ Ventanas (Atlanta)</li>
+    <li>8/2 – Family Day @ Park (Conyers – TBD)</li>
+  </ul>
+</section>
+
+<section class="soft">
+  <h3>Scan to Donate</h3>
+  <p>Add a QR code here linking to this page for flyers, tables, and programs.</p>
+</section>
+
+<footer>
+  All proceeds directly support the Newton High School Class of 2006 Scholarship Initiative.<br>
+  Questions or sponsorships: newtoncountyclass06@gmail.com
+</footer>
+
+</body>
+</html>
